@@ -1,0 +1,26 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>register</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Register</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-list>
+    <ion-item>
+    <ion-input type="text" placeholder="Email" [(ngModel)]="email" required/>
+  </ion-item>
+   <ion-item>
+      <ion-input type="password" placeholder="Password" [(ngModel)]="password" required>
+        <ion-input-password-toggle slot="end"></ion-input-password-toggle>
+      </ion-input>
+    </ion-item>
+  <p *ngIf="error !== ''">{{error}}</p>
+  <ion-button (click)="register(email, password)">Register</ion-button> 
+  </ion-list>
+
+</ion-content>

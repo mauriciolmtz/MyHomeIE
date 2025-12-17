@@ -1,0 +1,11 @@
+:host {// styles for the post content component
+    display: block; 
+    position: relative; 
+    left: -10px; 
+    width: calc(100% + 20px);
+    margin-top: 5px;
+    img{   // styles for images within the post content
+        width: 100%;
+        height: auto;
+    }
+}

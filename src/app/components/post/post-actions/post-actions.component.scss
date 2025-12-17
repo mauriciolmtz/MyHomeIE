@@ -1,0 +1,12 @@
+:host {
+  display: flex; // use flexbox for layout
+  margin-top: 10px; // add top margin
+  position: relative; // set position to relative for absolute positioning of children
+
+  fa-icon {
+    font-size: 1.6rem; //increase icon size
+    cursor: pointer; // change cursor to pointer on hover
+    position: absolute; // position icons absolutely within the host
+    right: 10px; // align icons to the right
+  }
+}

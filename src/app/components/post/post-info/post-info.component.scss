@@ -1,0 +1,18 @@
+:host{
+    margin-top: 0px; // remove top margin
+    display: block; // set display to block
+    ul{// styles for the unordered list within the post info component
+        list-style: none; // remove default list styling
+        padding: 0; // remove padding
+        margin: 0;  // remove margin
+        li{
+            margin-bottom: 5px; // add bottom margin to list items
+            & :last-child{
+                margin-bottom: 0; // remove bottom margin for the last list item
+            }
+            strong{
+                margin-right: 5px; // add right margin to strong elements
+            }
+        }
+    }
+}

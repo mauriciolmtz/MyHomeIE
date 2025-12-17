@@ -1,1 +1,24 @@
 
+:host{
+    fa-icon{ // styles for font awesome icons in the tab bar
+        color: black;
+        font-size: 1.4rem;
+    }
+    @media (prefers-color-scheme: dark) { // dark mode styles
+        fa-icon{
+            color: white;
+        }
+    }
+    ion-tab-button fa-icon.solid{ // styles for solid icons in tab buttons
+        display: none;
+    }
+    
+    ion-tab-button.tab-selected{ // styles for selected tab buttons
+        fa-icon.solid{
+            display: inline;
+        }
+        fa-icon.regular{
+            display: none;
+        }
+    }
+}

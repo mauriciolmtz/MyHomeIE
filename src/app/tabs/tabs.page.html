@@ -1,18 +1,18 @@
 <ion-tabs>
   <ion-tab-bar slot="bottom">
     <ion-tab-button tab="tab1" href="/tabs/tab1">
-      <ion-icon aria-hidden="true" name="triangle"></ion-icon>
-      <ion-label>Tab 1</ion-label>
+      <fa-icon [icon]="homeIcon" class="regular"></fa-icon> <!-- home icon -->
+      <fa-icon [icon]="homeIconSolid" class="solid"></fa-icon><!-- selected home icon -->
     </ion-tab-button>
 
     <ion-tab-button tab="tab2" href="/tabs/tab2">
-      <ion-icon aria-hidden="true" name="ellipse"></ion-icon>
-      <ion-label>Tab 2</ion-label>
+      <fa-icon [icon]="heartIcon" class="regular"></fa-icon> <!-- heart icon -->
+      <fa-icon [icon]="heartIconSolid" class="solid"></fa-icon><!-- selected heart icon -->
     </ion-tab-button>
 
     <ion-tab-button tab="tab3" href="/tabs/tab3">
-      <ion-icon aria-hidden="true" name="square"></ion-icon>
-      <ion-label>Tab 3</ion-label>
+      <fa-icon [icon]="userIcon" class="regular"></fa-icon> <!-- user icon -->
+      <fa-icon [icon]="userIconSolid" class="solid"></fa-icon><!-- selected user icon -->
     </ion-tab-button>
   </ion-tab-bar>
 </ion-tabs>

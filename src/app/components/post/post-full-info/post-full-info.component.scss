@@ -1,0 +1,18 @@
+:host{
+    margin-top: 0px;
+    display: block;
+    ul{// styles for the unordered list within the post full info component
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        li{
+            margin-bottom: 5px;
+            & :last-child{
+                margin-bottom: 0;
+            }
+            strong{
+                margin-right: 5px;
+            }
+        }
+    }
+}

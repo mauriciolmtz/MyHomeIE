@@ -1,0 +1,17 @@
+:host{
+    display: flex; // use flexbox for layout
+    .info{
+        margin-left: 5px;// space between avatar and info
+        padding-top: 6px; // align text vertically with avatar
+        line-height: 18px;// set line height for better readability
+        margin-bottom: 0px; // remove bottom margin for compact layout
+        strong, small{  
+        display: block; //
+        line-height: 18px;// set line height for better readability
+        }
+    }
+   ion-avatar{margin-top: auto; margin-bottom: auto;
+        width: 40px; // set avatar width
+        height: 40px; // set avatar height
+    }
+}

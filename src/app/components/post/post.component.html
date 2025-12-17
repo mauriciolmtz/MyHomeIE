@@ -1,0 +1,7 @@
+
+<div class="post-root" (click)="openDetails()"><!-- Root div for the post component with click event to open details -->
+	<app-post-header [user]="postData.userInfo"></app-post-header>	<!-- Post header component displaying user information -->
+	<app-post-content [content]="postData.media"></app-post-content>	<!-- Post content component displaying media content -->
+	<app-post-actions></app-post-actions>	<!-- Post actions component for user interactions -->
+	<app-post-info [info]="postData.postInfo"></app-post-info>	<!-- Post info component displaying additional post information -->	
+</div>
